@@ -9,7 +9,8 @@ Controle financeiro com o **Reis**, um agente que entende você do seu jeito:
 - Modo Dia de Pagamento 🪙
 - Cartões de crédito: faturas, parcelas, limite e simulador
 - Saldo por banco, salário bruto → líquido (INSS/IR 2026) e agenda de vale e pagamento
+- Limites por categoria com aviso quando chega perto ou passa
 
 **Usar:** abra https://elrafs.github.io/mereis/ no Chrome → Ajustes → Instalar ME.REI$.
 
-Versão Alpha 00.13 · por **@el.rafs**, com colaboração do Claude, IA da Anthropic.
+Versão Alpha 00.14 · por **@el.rafs**, com colaboração do Claude, IA da Anthropic.
